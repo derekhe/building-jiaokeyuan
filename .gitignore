@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.log
+/frames/
+/renders/draft_*
+/renders/p[0-9]*.jpg
+/renders/scout.jpg
